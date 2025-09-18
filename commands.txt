@@ -1,0 +1,8 @@
+ip.addr == 192.168.1.104 && ( tcp.port==8080 || udp.port==8080)
+
+3331 lossy_proxy <request_port> <forward_port>
+3331 lossy_proxy 56231 56232 -f 0.5 -r 0.5
+
+UPD h4 commands.txt
+
+/import/adams/5/z5541664/Desktop/COMP9331/ASS/
